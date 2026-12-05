@@ -1,0 +1,73 @@
+Folio
+Use case: ui-mockup. Production 2D Unity UI art for the Red Dragon Adventurers' Guild. Paint ONE blank rectangular in-universe stationery panel, front-on orthographic and full bleed, 3:2 landscape. Single warm pale ivory sheet on a slim oxblood leather folio backing, a glimpse of the layered paper edges at the base. A fine inset antique brass double rule and small elegantly engraved botanical leaf-sprigs at the four corners, bookbinder craftsmanship. The decoration must stay within the outer 6% of the rectangle; the broad interior is evenly lit near-ivory smooth paper with extremely subtle watercolor fibres for crisp dark live text. Matte, warm anime fantasy illustration with ink lines and restrained gouache, understated and professionally typeset in spirit. Use straight level edges for Unity nine-slicing; no objects, lettering, headings, central emblem, dividing lines, page fold, stains or border shadows across the writing field. The panel itself fills the canvas flush on all four edges. No scenery, no background margin.
+
+Binding
+Use case: ui-mockup. One blank finely bound oxblood leather label for a cozy fantasy adventurers' guild ledger, a usable 2D Unity UI texture. Straight-on, horizontal 3:2 rectangle fills the entire image to its edges. Deep dark plum-burgundy leather face with fine subtle grain, broadly uniform darkness for ivory live type laid on top. Fine antique gold double-ruled tooling, very small restrained embossed leaf curls confined to the outer corners, a thin corded leather edge. The tooling sits right up near the edge of the crop and can be sliced for UI buttons or headers. Quiet hand-painted gouache shading, amber patina on the gold, elegant bookbinder's craft. No label text, symbols in the center, clasps, folds, characters, objects, perspective, cast shadows or surrounding table. Leave the entire middle blank.
+
+GuildLogo
+The supplied logo is in Assets/Guild/Resources/Guild/UI.
+
+Shared menu button and four independent icons
+The built-in ImageGen used a screenshot of the Dungeons & Documents main menu as the reference. Unity composes the textures in GuildDesk.Cover.cs.
+
+Shared prompt for all five assets
+Use the attached Unity game screenshot only as the art-direction reference for the hand-painted fantasy guild menu assets. Create one finished 2D Unity UI sprite with a genuinely transparent background, isolated, crisp silhouette, and no cast shadow beyond the contour. Match its warm gold, light parchment, deep brown ink linework and subtle thin ivory outer sticker edge. Keep the strokes readable at small in-game size. The sprite must be centered with a small intact margin, with transparent pixels around every edge. No text, no letters, no watermarks, no scenery, no sheet of multiple objects.
+
+MenuButtonBase.png
+Generate only a single empty horizontal button background. It should be a symmetric fantasy parchment cartouche, about 5:1 measured by the visible silhouette, with warm ivory paper, fine gold frame, thin brown interior contour plus the thin ivory sticker edge, restrained curved lobed ends, and a tiny notch centered at the top and bottom. Keep the interior open, light, quiet and uniform for a separate icon and a label placed later in Unity. There are no icons or seals anywhere on this base. Make the rim precise and compact, parchment texture restrained, high quality painted fantasy UI asset in the exact aesthetic of the menu reference.
+
+MenuSeal.png
+Generate only the Continue icon. A deep red crimson wax seal with the relief silhouette of a small winged dragon in profile, warm red highlights, compact short reddish ribbons beneath, fine dark brown stroke and thin creamy ivory sticker edge, matching the first Unity menu button. A compact almost square mark, seen straight on. No parchment cartouche or button frame behind the seal.
+
+MenuQuill.png
+Generate only the New Game icon. One cream-colored feather quill slanting from lower left to upper right from a small plump deep teal ink bottle with a gold mouth and one tiny gold diamond on the glass, cream quill and warm gold highlights. Render as one compact nearly square silhouette, slightly upright, matching the screenshot's vintage ink bottle and feather. No parchment badge or background.
+
+MenuSettings.png
+Generate only the Settings icon. One simple warm golden seven-toothed artisan gear with a small recessed blue-teal center stone, a fine brown outline and thin cream sticker edge, matching the screenshot's gold and teal settings icon. Portrait free, front facing, compact symmetrical square-mark proportions. No parchment badge or button frame.
+
+MenuKey.png
+Generate only the Exit icon. One ornate antique gold key with a three-hole clover-shaped bow and one tiny teal jewel at the bow center, angled diagonally from upper left to lower right, compact enough for a square icon and visually matching the key in the screenshot's Exit button. Brown fine ink lines, warm painted gold and thin cream edge. No parchment, no badge, no button border.
+
+Printed Red Dragon crest
+Built-in ImageGen generated the crest. PrintGuildSeal.py prepares a transparent image for the hall, the register, the intake stationery and the ID card textures. LeafSeal.png retains its scene asset path.
+Create a single original heraldic RED DRAGON printed crest for the fantasy game Dungeons & Documents. Transparent square PNG, full isolated symbol, generous clear margins. One readable red / deep vermilion dragon rampant in profile facing left, stretching one foreclaw, large raised bat wing sweeping to the upper right, long tail curling back under the feet. Medieval bookplate meets hand-painted anime parchment UI. Crisp complex silhouette, subtle woodcut hatching inside the dragon and fine antique warm-gold highlights along horn, back and wing ridges. Use red and light antique gold that read well on both dark leather and pale parchment. Elegant, slightly narrow, use broad clean shapes at small sizes. A flat two-dimensional ink illustration, paper print effect, NOT a wax seal, no stamp edge, no bevel, no shiny volume, no shadow, no circle, no frame, no shield, no surrounding ornaments, absolutely no text or lettering. Entire emblem only, transparent outside it.
+
+DialogueFrame.png and ReplyRows.png
+Generated with built-in ImageGen from the supplied dialogue and response references. The four portrait backing bands in GuildDesk.Novel.cs sit beneath the illustrated aperture.
+
+DialogueFrame
+The attached image is a STYLE AND SHAPE REFERENCE. Extract/redraw just the bottom game dialogue HUD as a single blank, front-facing transparent PNG asset, maximally wide landscape canvas around 4:1. Trim all empty margins to a few pixels. One joined silhouette, no scene/no logo/no actual characters/no letters/no text anywhere. Copy the elegant visual-novel HUD design and relative composition: on far left an ornate warm gilded portrait frame occupying ~20% of the width and almost full height, upright with a roughly rectangular open portrait window (make the window fully transparent alpha to insert a character later), gently sloping lower corners and a small gold leaf-and-diamond crest at the bottom; on the remaining ~80% width a wide cream fine-grain parchment textbox with thin dimensional polished gold-and-umber outlines, decorative carved corners, spacious completely blank center. Its top starts about one fourth down the asset's height, bottom aligned with the portrait. Above its upper-left edge, immediately to the right of the portrait, a short gilded blank name plaque integrated into the edge, with a little teal inkwell and ivory feather quill at its left; the rest of the upper strip above the textbox is alpha. Warm luminous caramel gold, ink-brown outlines, crisp polished hand-painted anime fantasy art. The parchment is opaque, empty, pale warm cream; only the outside and the portrait hole are transparent. Keep the whole silhouette visible, straight, and symmetrical with no white sticker outlines. Do not add a second quill or extra objects.
+
+ReplyRows
+Rebuild the attached game response buttons as a clean production UI sprite sheet, transparent background. Exactly TWO long thin horizontal choice bars stacked with a clearly transparent gap, both perfectly matching in shape, width, height, silhouette, and horizontal alignment. TOP bar: neutral light cream parchment center, dark amber and brown line border, softly bevelled gold tapered corners, small gold diamond bullet inside the left end. BOTTOM bar: highlighted honey-gold/yellow center with luminous gold edge and the same diamond at the same position. Match the attached visual-novel fantasy anime warm hand-painted quality. No text, no letters or writing anywhere; blank smooth space to the right of the diamond. Both bars should be very wide about 13:1 each, with even central bands suitable for horizontal slicing. Keep alpha outside and between the buttons, small margins only, landscape canvas. No panel behind, no shadows merging the two bars, no other elements.
+
+Guild supply shop
+The built-in ImageGen used the attached warm fantasy shop as an art reference. Unity draws the catalogue directly over the guild hall.
+
+
+Shared prompt for the item art
+Use the attached shop concept as a style reference, not as a screenshot to reproduce. One hand-painted fantasy catalogue item sprite for this same cozy warm guild, warm gouache painting, dark brown fine ink contours, brass and antique-cream highlights, crisp silhouette legible at a small size, illustrated orthographic three-quarter view. Virtually square rendering, centered isolated object filling most of the square and completely inside it with clear margins. Use a genuinely transparent RGBA background with no scene, no floor, no panel, no box, no lettering, no watermark, and no other objects.
+
+Shop/Paper.png
+A small neatly squared stack of warm cream blank parchment sheets, slightly scalloped offset edges, tied with one burgundy ribbon and a simple brown knot. Leave the paper blank. Cream-gold palette with burgundy accent.
+
+Shop/Kit.png
+A compact rust-brown leather rescue satchel with rounded flap, an antique brass clasp and a short loop of neatly coiled rope held by its side straps, all one coherent icon silhouette. First-aid expedition equipment, sturdy and tactile.
+
+Shop/Lantern.png
+One sturdy antique brass expedition lantern, with a small top loop, dark bronze cage and softly lit warm honey glass. Make the flame visible through the glass. Confine the glow to the glass so the outline is crisp.
+
+Shop/Cloak.png
+One warm brown traveling cloak with a moss-green lining, short folded hood and simple antique brass clasp, arranged like an inventory icon, showing orderly folds. No person, mannequin or hanging rod.
+
+Shop/Elixir.png
+A small rounded violet glass flask containing violet shimmering liquid, closed with a brown cork and a brass band with a tiny clear amber bead at its neck. Alchemist's focus elixir. No printed label or text.
+
+Shop/Coin.png
+One attractive stamped gold guild coin shown slightly tilted with a tiny stylized dragon sigil in shallow relief at its center, thick round gold edge with fine grooves and clear warm highlights. No engravings that look like text, no coins behind it.
+
+Daybreak.png · ImageGen
+Широкая иллюстрация 16:9 для заставки новой смены в фэнтезийной гильдии. Рассвет над средневековым городом в долине, с крышами, башнями и полосами тумана. Как гравюра из старинной книги, тонкая штриховка и акварель на зернистой бумаге. Чернильный индиго, сливовые тени, медь и медово-золотой свет низко справа. Детализированные крыши и деревья по нижнему краю, изящная башня слева, слои дальних холмов. Центральная область кадра от 30 до 70 процентов ширины и от 30 до 65 процентов высоты — спокойный тёмный дымчато-синий туман, чтобы поверх игры можно было прочитать светлый заголовок. Полный кадр без рамок, надписей, цифр, логотипов и персонажей.
+
+CreatureClip.png · ImageGen
+Акварельная иконка предмета для уютной фэнтезийной гильдии: одна золотистая ушная клипса в форме открытой дужки с маленьким гранёным синим камнем. Видны застёжка и просвет дужки. Крупный читаемый силуэт, тонкий тёмный контур, мягкая бумажная фактура, небольшой светлый кант по контуру. Предмет целиком по центру на прозрачном фоне. Без уха, рук, рамки, текста и подставки.

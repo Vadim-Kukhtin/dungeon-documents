@@ -1,0 +1,18 @@
+Guild NPC speech
+
+Supertonic 3 is provided by Supertone under the BigScience Open RAIL-M license.
+Use and redistribution of the bundled model are subject to MODEL-LICENSE.txt,
+including the use restrictions in Attachment A. These restrictions apply to
+all users of the model, including subsequent recipients.
+https://huggingface.co/Supertone/supertonic-3
+
+The bundled INT8 ONNX weights and packed voice styles were converted and
+quantized by the sherpa-onnx project. Source distribution:
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2
+The accompanying sample-code license is in Supertonic-sample-code-MIT.txt.
+
+sherpa-onnx 2.0.3, k2-fsa authors, Apache License 2.0 (sherpa-LICENSE.txt).
+https://github.com/k2-fsa/sherpa-onnx
+ONNX Runtime, Microsoft Corporation, MIT (ONNXRuntime-LICENSE.txt).
+See also ONNXRuntime-ThirdPartyNotices.txt.
+https://onnxruntime.ai/

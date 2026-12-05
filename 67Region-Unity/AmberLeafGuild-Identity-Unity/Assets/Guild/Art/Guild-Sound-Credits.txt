@@ -1,0 +1,49 @@
+Звуки стойки гильдии «Красный Дракон»
+
+Step, StepB, Seal, Cord, PageTurnA, PageTurnB, PaperThrow, PaperImpact,
+BoardPin, Basket, DoorOpen, DoorClose, CardHandle
+Шаги, работа с документами, доска, корзина и дверь. Kenney, набор «RPG Audio».
+https://kenney.nl/assets/rpg-audio
+
+PaperLift, PaperPlace, PaperCrumple
+Шелест и сминание бумаги. Luckius, набор «Various Paper Sound Effects».
+https://opengameart.org/content/various-paper-sound-effects
+
+Quill
+Звук письма. Запись «pencil_write» сделал NachtmahrTV. AntumDeluge включил её в набор «Pencil Sounds».
+https://opengameart.org/content/pencil-sounds
+
+DeskBell
+Оригинальный звук для игры. Синтез удара и затухающих резонансов латунного настольного звонка.
+
+OrbReveal, HexPulse
+Отклик сферы и сигнал измерительного шестигранника. JaggedStone, набор «Magic Spell SFX».
+https://opengameart.org/content/magic-spell-sfx
+
+Авторы опубликовали перечисленные звуки на условиях Creative Commons CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Для игры записи сведены в моно, обрезаны и отрегулированы по громкости.
+
+Coins, Achievement
+Оригинальные звуки игры. Для монет синтезированы короткие металлические удары, для достижения — восходящий перезвон.
+
+Музыка в зале гильдии и главном меню
+
+Автор четырёх композиций — RandomMind.
+
+The Old Tower Inn (Hearth.ogg)
+https://opengameart.org/content/medieval-the-old-tower-inn
+
+Harvest Season (Courtyard.ogg)
+https://opengameart.org/content/medieval-harvest-season
+
+The Bard’s Tale (Scriptorium.ogg)
+https://opengameart.org/content/medieval-the-bards-tale
+
+Exploration (Lanterns.ogg)
+https://opengameart.org/content/medieval-exploration
+
+Лицензия оригинальных записей — Creative Commons CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Для игры подрезаны паузы в начале и конце, выровнена громкость. Записи сохранены в стерео Ogg Vorbis.
