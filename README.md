@@ -2,7 +2,7 @@
 
 ## Гильдия «Красный Дракон»
 
-[itch.io](ИТЧ) Итч
+[itch.io](https://bugagingo.itch.io/dungeon-and-documents) Итч
 
 [gameplay-trailer](https://www.youtube.com/watch?v=_5ThWzzRBik) Трейлер геймплея
 
